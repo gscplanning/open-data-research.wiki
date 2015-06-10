@@ -1,0 +1,1 @@
+Because GSCPC deals at the county and municipal levels of government, we wanted to get an idea of the prevalence of open data access in Kentucky at similar levels. We have carried out a survey of the 120 counties in Kentucky to ascertain the accessibility of GIS, PVA, and general government data within each. As the results of those become available, they will be presented here.
