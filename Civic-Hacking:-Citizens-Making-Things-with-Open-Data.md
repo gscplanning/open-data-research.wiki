@@ -27,6 +27,17 @@
 - [Crimes](https://www.louiewatch.com/crime/schema/)
 - [Restaurant Inspections](https://www.louiewatch.com/restaurant-inspections/schema/)
 
+
+***
+
+## California
+
+### Los Angeles
+
+#### Omar Ureta
+
+- [Built:LA](http://cityhubla.github.io/LA_Building_Age)
+
 ## New York
 
 ### New York City
@@ -34,6 +45,14 @@
 #### [Chris Whong](http://chriswhong.com/)
 
 - [Pluto Data Downloader](http://chriswhong.github.io/plutoplus/)<br>*[How it works](http://chriswhong.com/open-data/building-a-custom-downloader-for-nycs-pluto-data/)*<br>![](https://github.com/gscplanning/open-data-research/raw/gh-pages/img/pluto-data-downloader.JPG)
+
+## Oregon
+
+### Portland
+
+#### Justin Palmer
+
+- [Portland Oregon: The Age of a City](http://labratrevenge.com/pdx/)<br>![](https://github.com/gscplanning/open-data-research/raw/gh-pages/img/pdx-building-age.JPG)
 
 ## Vermont
 
