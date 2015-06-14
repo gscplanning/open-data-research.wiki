@@ -20,6 +20,12 @@ Open data has become widely accepted in larger cities and counties across the US
 
 [ABQ Data](https://www.cabq.gov/abq-data/)
 
+### Asheville, NC
+
+[SimpliCity](http://cityofasheville.github.io/simplicity-ui)
+
+[![](https://github.com/gscplanning/open-data-research/raw/gh-pages/img/simplicity-video.JPG)](https://www.youtube.com/watch?v=Pdcmt00fcHY)
+
 ### Atlanta, GA
 
 [Atlanta Regional Commission](http://arc.garc.opendata.arcgis.com/)
