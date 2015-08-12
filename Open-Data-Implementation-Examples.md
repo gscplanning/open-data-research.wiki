@@ -181,3 +181,7 @@ Open data has become widely accepted in larger cities and counties across the US
 ### Edmonton, AB (Canada)
 
 [The City of Edmonton Open Data Catalogue](https://data.edmonton.ca/) 
+
+### Luxembourg
+
+[Luxembourg Geoportal](http://beta.geoportail.lu/)
