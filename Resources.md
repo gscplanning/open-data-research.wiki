@@ -10,6 +10,8 @@
 
 ["The Flawed Economics of Closed Government Data"](http://mapbrief.com/2013/03/26/the-flawed-economics-of-closed-government-data/) - Brian Timoney
 
+["The Open Data Delusion"](http://brokentoilets.org/article/open-data-delusion/) - Giuseppe Sollazzo
+
 ## Organizations
 
 [U.S. Open Data](https://usopendata.org/)
