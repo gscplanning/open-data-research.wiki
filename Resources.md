@@ -16,6 +16,10 @@
 
 [U.S. Open Data](https://usopendata.org/)
 
+## Misc.
+
+[Public Policy for Public Data: A step-by-step checklist and resource guide for creating open data policy](http://whatworkscities.sunlightfoundation.com/)
+
 ## Images
 
 [![](https://raw.githubusercontent.com/gscplanning/open-data-research/gh-pages/articles/metroGIS_poster.jpg)](https://spatialreserves.wordpress.com/2014/04/28/arguments-for-free-and-open-data-from-local-governments/)
